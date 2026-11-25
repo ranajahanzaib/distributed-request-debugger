@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Distributed Request Debugger in research or teaching, please cite this software."
+title: "Distributed Request Debugger"
+version: 0.1.0
+authors:
+  - family-names: Rana
+    given-names: Jahanzaib
+    orcid: "https://orcid.org/0009-0006-7085-0440"
+repository-code: "https://github.com/ranajahanzaib/distributed-request-debugger"
+license: MIT
+abstract: "Find out why a request is slow across multiple backend services. Demonstrates distributed tracing, real PostgreSQL lock contention, and evidence-backed latency analysis with OpenTelemetry, Tempo, Prometheus, and Grafana."
+keywords:
+  - distributed-tracing
+  - opentelemetry
+  - latency-analysis
+  - postgresql
+  - performance-debugging
